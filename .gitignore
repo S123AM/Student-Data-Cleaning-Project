@@ -1,4 +1,7 @@
 
+# Conda/Python Virtual Environment
+preprocessing_env/
+
 # Python cache
 __pycache__/
 *.pyc
